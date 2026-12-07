@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Survey Form</title>
+</head>
+<body>
+    <h2>Survey Form</h2>
+    <form>
+        <h3>Section 1</h3>
+        <p><b>1.1. Which of the following services do you use?</b></p>
+        <table>
+            <tr>
+                <td><input type="checkbox" name="service" value="1"> Service 1</td>
+                <td><input type="checkbox" name="service" value="2"> Service 2</td>
+            </tr>
+            <tr>
+                <td><input type="checkbox" name="service" value="3"> Service 3</td>
+                <td><input type="checkbox" name="service" value="4"> Service 4</td>
+            </tr>
+            <tr>
+                <td colspan="2"><input type="checkbox" name="service" value="Other"> Other: <input type="text" name="other_service"></td>
+            </tr>
+        </table>
+
+        <p><b>1.2. How would you rate our services with our service in terms of...</b></p>
+        <table border="1" cellpadding="8" cellspacing="2">
+            <tr bgcolor="lightgray">
+                <th></th>
+                <th>Excellent</th>
+                <th>Very Good</th>
+                <th>Good</th>
+                <th>Fair</th>
+                <th>Poor</th>
+            </tr>
+            <tr>
+                <td>Your overall experience:</td>
+                <td align="center"><input type="radio" name="overall" value="5"></td>
+                <td align="center"><input type="radio" name="overall" value="4"></td>
+                <td align="center"><input type="radio" name="overall" value="3"></td>
+                <td align="center"><input type="radio" name="overall" value="2"></td>
+                <td align="center"><input type="radio" name="overall" value="1"></td>
+            </tr>
+            <tr>
+                <td>The value of our service:</td>
+                <td align="center"><input type="radio" name="value" value="5"></td>
+                <td align="center"><input type="radio" name="value" value="4"></td>
+                <td align="center"><input type="radio" name="value" value="3"></td>
+                <td align="center"><input type="radio" name="value" value="2"></td>
+                <td align="center"><input type="radio" name="value" value="1"></td>
+            </tr>
+            <tr>
+                <td>Promptness of our service</td>
+                <td align="center"><input type="radio" name="promptness" value="5"></td>
+                <td align="center"><input type="radio" name="promptness" value="4"></td>
+                <td align="center"><input type="radio" name="promptness" value="3"></td>
+                <td align="center"><input type="radio" name="promptness" value="2"></td>
+                <td align="center"><input type="radio" name="promptness" value="1"></td>
+            </tr>
+            <tr>
+                <td>The courtesy of our staff:</td>
+                <td align="center"><input type="radio" name="courtesy" value="5"></td>
+                <td align="center"><input type="radio" name="courtesy" value="4"></td>
+                <td align="center"><input type="radio" name="courtesy" value="3"></td>
+                <td align="center"><input type="radio" name="courtesy" value="2"></td>
+                <td align="center"><input type="radio" name="courtesy" value="1"></td>
+            </tr>
+        </table>
+
+        <p>
+            Any comments or suggestions<br>
+            <textarea name="comments" rows="4" cols="50"></textarea>
+        </p>
+
+        <h3>Section 2</h3>
+        <p><b>2.1. How may we reach you? (optional)</b></p>
+        <table>
+            <tr>
+                <td>Your name:</td>
+                <td><input type="text" name="name"></td>
+            </tr>
+            <tr>
+                <td>Phone:</td>
+                <td><input type="text" name="phone"></td>
+            </tr>
+            <tr>
+                <td>Email:</td>
+                <td><input type="email" name="email"></td>
+            </tr>
+        </table>
+
+        <p>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </p>
+    </form>
+</body>
+</html>
